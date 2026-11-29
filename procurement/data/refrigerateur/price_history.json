@@ -68,6 +68,10 @@
       "2026-11-22": {
         "min": 949,
         "typical": 1049
+      },
+      "2026-11-29": {
+        "min": 949,
+        "typical": 1049
       }
     },
     "checks": [
@@ -206,6 +210,14 @@
         "notes": "Prix stable autour de 1050 EUR chez Darty/Boulanger. Déstockage possible sur marketplace Amazon ou CDiscount autour de 949-980 EUR. Black Friday 2026 pourrait faire baisser.",
         "trend": "stable",
         "confidence": 38
+      },
+      {
+        "date": "2026-11-29",
+        "typical": 1049,
+        "low": 949,
+        "notes": "Prix stable autour de 1000-1100 EUR chez les grands retailers FR. Destockage possible sur marketplace Amazon ou CDiscount avec remises 8-10%. Black Friday 2026 pourrait générer des offres ponctuelles.",
+        "trend": "stable",
+        "confidence": 32
       }
     ]
   },
@@ -276,6 +288,10 @@
         "typical": 779
       },
       "2026-11-22": {
+        "min": 699,
+        "typical": 789
+      },
+      "2026-11-29": {
         "min": 699,
         "typical": 789
       }
@@ -416,6 +432,14 @@
         "notes": "Modèle bien distribué, pression concurrentielle forte. Promos régulières chez Boulanger et Amazon.fr. Tendance légèrement baissière sur 2026.",
         "trend": "baisse",
         "confidence": 42
+      },
+      {
+        "date": "2026-11-29",
+        "typical": 789,
+        "low": 699,
+        "notes": "Modèle bien distribué, concurrence forte sur ce segment. Promos fréquentes chez Boulanger et Darty. Prix bas observables en déstockage ou bundle. Tendance légère à la baisse sur 12 mois.",
+        "trend": "baisse",
+        "confidence": 30
       }
     ]
   },
@@ -487,6 +511,10 @@
       },
       "2026-11-22": {
         "min": 659,
+        "typical": 749
+      },
+      "2026-11-29": {
+        "min": 649,
         "typical": 749
       }
     },
@@ -626,6 +654,14 @@
         "notes": "Modèle très répandu, forte concurrence inter-enseignes. CDiscount et marketplace Amazon souvent les moins chers. Promos fréquentes.",
         "trend": "baisse",
         "confidence": 40
+      },
+      {
+        "date": "2026-11-29",
+        "typical": 749,
+        "low": 649,
+        "notes": "Modèle populaire en FR, prix compétitif. Remises régulières chez Fnac/Darty. Marketplace CDiscount parfois 10-15% moins cher. Période fin novembre favorable aux promos.",
+        "trend": "stable",
+        "confidence": 31
       }
     ]
   },
@@ -698,6 +734,10 @@
       "2026-11-22": {
         "min": 769,
         "typical": 849
+      },
+      "2026-11-29": {
+        "min": 769,
+        "typical": 839
       }
     },
     "checks": [
@@ -836,6 +876,14 @@
         "notes": "Prix catalogue stable chez revendeurs officiels. Quelques offres déstockage sur CDiscount ou marketplace autour de 769-799 EUR. Pas de promo majeure identifiée.",
         "trend": "stable",
         "confidence": 36
+      },
+      {
+        "date": "2026-11-29",
+        "typical": 839,
+        "low": 769,
+        "notes": "Positionnement milieu-haut de gamme Liebherr. Prix généralement tenus par la marque. Remises modérées. Peu de déstockage agressif observé historiquement sur cette gamme.",
+        "trend": "stable",
+        "confidence": 30
       }
     ]
   },
@@ -907,6 +955,10 @@
       },
       "2026-11-22": {
         "min": 699,
+        "typical": 779
+      },
+      "2026-11-29": {
+        "min": 689,
         "typical": 779
       }
     },
@@ -1046,6 +1098,14 @@
         "notes": "Modèle iQ300 bien positionné. Distribution large (Darty, Fnac, Boulanger). Promos ponctuelles fréquentes, tendance stable à légèrement baissière en fin 2026.",
         "trend": "stable",
         "confidence": 39
+      },
+      {
+        "date": "2026-11-29",
+        "typical": 779,
+        "low": 689,
+        "notes": "Groupe BSH (même base que Bosch), prix proches. Disponible chez Darty, Boulanger. Promos Black Friday/soldes peuvent descendre sous 700 EUR. Tendance stable à légèrement baissière.",
+        "trend": "stable",
+        "confidence": 29
       }
     ]
   },
@@ -1117,6 +1177,10 @@
       },
       "2026-11-22": {
         "min": 779,
+        "typical": 849
+      },
+      "2026-11-29": {
+        "min": 749,
         "typical": 849
       }
     },
@@ -1256,6 +1320,14 @@
         "notes": "Gamme AEG premium, moins de points de vente en promo. Fnac et Darty principaux distributeurs. Marketplace peut proposer 779-799 EUR. Tendance stable.",
         "trend": "stable",
         "confidence": 35
+      },
+      {
+        "date": "2026-11-29",
+        "typical": 849,
+        "low": 749,
+        "notes": "Groupe Electrolux, distribution correcte en FR. Prix catalogue honoré chez la plupart des enseignes. Marketplace Amazon peut offrir 10-12% de remise. Modèle moins promu que LG ou Bosch.",
+        "trend": "stable",
+        "confidence": 28
       }
     ]
   }
