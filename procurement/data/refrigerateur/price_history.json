@@ -72,6 +72,10 @@
       "2026-11-29": {
         "min": 949,
         "typical": 1049
+      },
+      "2026-12-06": {
+        "min": 949,
+        "typical": 1049
       }
     },
     "checks": [
@@ -218,6 +222,14 @@
         "notes": "Prix stable autour de 1000-1100 EUR chez les grands retailers FR. Destockage possible sur marketplace Amazon ou CDiscount avec remises 8-10%. Black Friday 2026 pourrait générer des offres ponctuelles.",
         "trend": "stable",
         "confidence": 32
+      },
+      {
+        "date": "2026-12-06",
+        "typical": 1049,
+        "low": 949,
+        "notes": "Prix stable autour de 1050 EUR chez la plupart des enseignes. Destockage possible sur marketplace Amazon ou Cdiscount avec quelques unités autour de 949 EUR. Noël 2026 peut induire des promos flash courtes.",
+        "trend": "stable",
+        "confidence": 32
       }
     ]
   },
@@ -294,6 +306,10 @@
       "2026-11-29": {
         "min": 699,
         "typical": 789
+      },
+      "2026-12-06": {
+        "min": 699,
+        "typical": 779
       }
     },
     "checks": [
@@ -440,6 +456,14 @@
         "notes": "Modèle bien distribué, concurrence forte sur ce segment. Promos fréquentes chez Boulanger et Darty. Prix bas observables en déstockage ou bundle. Tendance légère à la baisse sur 12 mois.",
         "trend": "baisse",
         "confidence": 30
+      },
+      {
+        "date": "2026-12-06",
+        "typical": 779,
+        "low": 699,
+        "notes": "Modèle bien distribué, régulièrement en promo chez Boulanger et Fnac. Prix réel souvent sous la cible client. Tendance légère à la baisse sur ce segment LG NoFrost entrée de gamme premium.",
+        "trend": "baisse",
+        "confidence": 35
       }
     ]
   },
@@ -516,6 +540,10 @@
       "2026-11-29": {
         "min": 649,
         "typical": 749
+      },
+      "2026-12-06": {
+        "min": 649,
+        "typical": 729
       }
     },
     "checks": [
@@ -662,6 +690,14 @@
         "notes": "Modèle populaire en FR, prix compétitif. Remises régulières chez Fnac/Darty. Marketplace CDiscount parfois 10-15% moins cher. Période fin novembre favorable aux promos.",
         "trend": "stable",
         "confidence": 31
+      },
+      {
+        "date": "2026-12-06",
+        "typical": 729,
+        "low": 649,
+        "notes": "Modèle très concurrentiel, souvent soldé en fin d'année. Darty et Boulanger pratiquent des remises régulières. Prix catalogue 750 EUR mais le prix réel est fréquemment en dessous.",
+        "trend": "baisse",
+        "confidence": 33
       }
     ]
   },
@@ -738,6 +774,10 @@
       "2026-11-29": {
         "min": 769,
         "typical": 839
+      },
+      "2026-12-06": {
+        "min": 769,
+        "typical": 829
       }
     },
     "checks": [
@@ -884,6 +924,14 @@
         "notes": "Positionnement milieu-haut de gamme Liebherr. Prix généralement tenus par la marque. Remises modérées. Peu de déstockage agressif observé historiquement sur cette gamme.",
         "trend": "stable",
         "confidence": 30
+      },
+      {
+        "date": "2026-12-06",
+        "typical": 829,
+        "low": 769,
+        "notes": "Prix légèrement en dessous de la cible client observée. Liebherr moins sujet aux grosses promos mais quelques offres marketplace possibles. Stable sur le long terme.",
+        "trend": "stable",
+        "confidence": 30
       }
     ]
   },
@@ -960,6 +1008,10 @@
       "2026-11-29": {
         "min": 689,
         "typical": 779
+      },
+      "2026-12-06": {
+        "min": 689,
+        "typical": 759
       }
     },
     "checks": [
@@ -1106,6 +1158,14 @@
         "notes": "Groupe BSH (même base que Bosch), prix proches. Disponible chez Darty, Boulanger. Promos Black Friday/soldes peuvent descendre sous 700 EUR. Tendance stable à légèrement baissière.",
         "trend": "stable",
         "confidence": 29
+      },
+      {
+        "date": "2026-12-06",
+        "typical": 759,
+        "low": 689,
+        "notes": "Groupe BSH (même base que Bosch), prix souvent alignés. Promos fréquentes en période de fêtes. Quelques offres Cdiscount marketplace plus agressives possibles.",
+        "trend": "stable",
+        "confidence": 31
       }
     ]
   },
@@ -1181,6 +1241,10 @@
       },
       "2026-11-29": {
         "min": 749,
+        "typical": 849
+      },
+      "2026-12-06": {
+        "min": 779,
         "typical": 849
       }
     },
@@ -1326,6 +1390,14 @@
         "typical": 849,
         "low": 749,
         "notes": "Groupe Electrolux, distribution correcte en FR. Prix catalogue honoré chez la plupart des enseignes. Marketplace Amazon peut offrir 10-12% de remise. Modèle moins promu que LG ou Bosch.",
+        "trend": "stable",
+        "confidence": 28
+      },
+      {
+        "date": "2026-12-06",
+        "typical": 849,
+        "low": 779,
+        "notes": "AEG positionné premium, moins de promos agressives. Prix courant proche de la cible. Distribution plus sélective, moins de marketplace discount. Tendance stable.",
         "trend": "stable",
         "confidence": 28
       }
