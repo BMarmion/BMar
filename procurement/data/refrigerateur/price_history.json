@@ -76,6 +76,10 @@
       "2026-12-06": {
         "min": 949,
         "typical": 1049
+      },
+      "2026-12-13": {
+        "min": 949,
+        "typical": 1049
       }
     },
     "checks": [
@@ -230,6 +234,14 @@
         "notes": "Prix stable autour de 1050 EUR chez la plupart des enseignes. Destockage possible sur marketplace Amazon ou Cdiscount avec quelques unités autour de 949 EUR. Noël 2026 peut induire des promos flash courtes.",
         "trend": "stable",
         "confidence": 32
+      },
+      {
+        "date": "2026-12-13",
+        "typical": 1049,
+        "low": 949,
+        "notes": "Prix stable autour de 1000-1100 EUR. Destockage possible sur CDiscount ou marketplace Amazon. Modèle premium NoFrost BioFresh, peu de promos agressives.",
+        "trend": "stable",
+        "confidence": 35
       }
     ]
   },
@@ -308,6 +320,10 @@
         "typical": 789
       },
       "2026-12-06": {
+        "min": 699,
+        "typical": 779
+      },
+      "2026-12-13": {
         "min": 699,
         "typical": 779
       }
@@ -464,6 +480,14 @@
         "notes": "Modèle bien distribué, régulièrement en promo chez Boulanger et Fnac. Prix réel souvent sous la cible client. Tendance légère à la baisse sur ce segment LG NoFrost entrée de gamme premium.",
         "trend": "baisse",
         "confidence": 35
+      },
+      {
+        "date": "2026-12-13",
+        "typical": 779,
+        "low": 699,
+        "notes": "Modèle très diffusé sur Darty/Boulanger/Fnac. Promos fréquentes, notamment lors des soldes ou Black Friday. Prix réel souvent sous la cible client.",
+        "trend": "baisse",
+        "confidence": 40
       }
     ]
   },
@@ -544,6 +568,10 @@
       "2026-12-06": {
         "min": 649,
         "typical": 729
+      },
+      "2026-12-13": {
+        "min": 669,
+        "typical": 749
       }
     },
     "checks": [
@@ -698,6 +726,14 @@
         "notes": "Modèle très concurrentiel, souvent soldé en fin d'année. Darty et Boulanger pratiquent des remises régulières. Prix catalogue 750 EUR mais le prix réel est fréquemment en dessous.",
         "trend": "baisse",
         "confidence": 33
+      },
+      {
+        "date": "2026-12-13",
+        "typical": 749,
+        "low": 669,
+        "notes": "Modèle très concurrentiel, largement distribué. Prix souvent négociés en dessous du catalogue. Promos régulières chez Boulanger et Darty.",
+        "trend": "stable",
+        "confidence": 42
       }
     ]
   },
@@ -777,6 +813,10 @@
       },
       "2026-12-06": {
         "min": 769,
+        "typical": 829
+      },
+      "2026-12-13": {
+        "min": 749,
         "typical": 829
       }
     },
@@ -932,6 +972,14 @@
         "notes": "Prix légèrement en dessous de la cible client observée. Liebherr moins sujet aux grosses promos mais quelques offres marketplace possibles. Stable sur le long terme.",
         "trend": "stable",
         "confidence": 30
+      },
+      {
+        "date": "2026-12-13",
+        "typical": 829,
+        "low": 749,
+        "notes": "Prix légèrement en dessous de la cible client observée. Disponible en destockage sur Amazon marketplace. Moins de promos que les marques grand public.",
+        "trend": "stable",
+        "confidence": 33
       }
     ]
   },
@@ -1012,6 +1060,10 @@
       "2026-12-06": {
         "min": 689,
         "typical": 759
+      },
+      "2026-12-13": {
+        "min": 699,
+        "typical": 769
       }
     },
     "checks": [
@@ -1166,6 +1218,14 @@
         "notes": "Groupe BSH (même base que Bosch), prix souvent alignés. Promos fréquentes en période de fêtes. Quelques offres Cdiscount marketplace plus agressives possibles.",
         "trend": "stable",
         "confidence": 31
+      },
+      {
+        "date": "2026-12-13",
+        "typical": 769,
+        "low": 699,
+        "notes": "Gamme iQ300 bien distribuée. Prix compétitif vs cible. Tendance légère baisse sur ce segment entrée/milieu de gamme Siemens. CDiscount parfois agressif.",
+        "trend": "baisse",
+        "confidence": 38
       }
     ]
   },
@@ -1245,6 +1305,10 @@
       },
       "2026-12-06": {
         "min": 779,
+        "typical": 849
+      },
+      "2026-12-13": {
+        "min": 769,
         "typical": 849
       }
     },
@@ -1400,6 +1464,14 @@
         "notes": "AEG positionné premium, moins de promos agressives. Prix courant proche de la cible. Distribution plus sélective, moins de marketplace discount. Tendance stable.",
         "trend": "stable",
         "confidence": 28
+      },
+      {
+        "date": "2026-12-13",
+        "typical": 849,
+        "low": 769,
+        "notes": "Modèle AEG inox, distribution plus sélective. Prix catalogue souvent respecté, promotions moins fréquentes. Marketplace peut offrir -10% à -15%.",
+        "trend": "stable",
+        "confidence": 30
       }
     ]
   }
