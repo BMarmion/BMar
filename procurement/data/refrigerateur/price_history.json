@@ -80,6 +80,10 @@
       "2026-12-13": {
         "min": 949,
         "typical": 1049
+      },
+      "2026-12-20": {
+        "min": 949,
+        "typical": 1049
       }
     },
     "checks": [
@@ -242,6 +246,14 @@
         "notes": "Prix stable autour de 1000-1100 EUR. Destockage possible sur CDiscount ou marketplace Amazon. Modèle premium NoFrost BioFresh, peu de promos agressives.",
         "trend": "stable",
         "confidence": 35
+      },
+      {
+        "date": "2026-12-20",
+        "typical": 1049,
+        "low": 949,
+        "notes": "Modèle haut de gamme NoFrost BioFresh, prix stables chez Darty/Boulanger autour de 1049 EUR, déstockages ponctuels marketplace Amazon ou Cdiscount vers 949-980 EUR. Période de fêtes peut générer quelques promos flash.",
+        "trend": "stable",
+        "confidence": 42
       }
     ]
   },
@@ -324,6 +336,10 @@
         "typical": 779
       },
       "2026-12-13": {
+        "min": 699,
+        "typical": 779
+      },
+      "2026-12-20": {
         "min": 699,
         "typical": 779
       }
@@ -488,6 +504,14 @@
         "notes": "Modèle très diffusé sur Darty/Boulanger/Fnac. Promos fréquentes, notamment lors des soldes ou Black Friday. Prix réel souvent sous la cible client.",
         "trend": "baisse",
         "confidence": 40
+      },
+      {
+        "date": "2026-12-20",
+        "typical": 779,
+        "low": 699,
+        "notes": "Combiné LG Door Cooling+ très vendu, promotions fréquentes chez Boulanger et Fnac. Prix courant autour de 779 EUR, baisses régulières vers 699-729 EUR lors d'opérations commerciales. Fin d'année favorable aux promos.",
+        "trend": "baisse",
+        "confidence": 45
       }
     ]
   },
@@ -572,6 +596,10 @@
       "2026-12-13": {
         "min": 669,
         "typical": 749
+      },
+      "2026-12-20": {
+        "min": 649,
+        "typical": 729
       }
     },
     "checks": [
@@ -734,6 +762,14 @@
         "notes": "Modèle très concurrentiel, largement distribué. Prix souvent négociés en dessous du catalogue. Promos régulières chez Boulanger et Darty.",
         "trend": "stable",
         "confidence": 42
+      },
+      {
+        "date": "2026-12-20",
+        "typical": 729,
+        "low": 649,
+        "notes": "Référence très distribuée, forte concurrence entre enseignes. Prix courant ~729 EUR, marketplace et déstockages permettent d'atteindre 649-669 EUR. Tendance légère à la baisse sur ce segment en 2026.",
+        "trend": "baisse",
+        "confidence": 44
       }
     ]
   },
@@ -816,6 +852,10 @@
         "typical": 829
       },
       "2026-12-13": {
+        "min": 749,
+        "typical": 829
+      },
+      "2026-12-20": {
         "min": 749,
         "typical": 829
       }
@@ -980,6 +1020,14 @@
         "notes": "Prix légèrement en dessous de la cible client observée. Disponible en destockage sur Amazon marketplace. Moins de promos que les marques grand public.",
         "trend": "stable",
         "confidence": 33
+      },
+      {
+        "date": "2026-12-20",
+        "typical": 829,
+        "low": 749,
+        "notes": "Combiné entrée gamme Liebherr NoFrost, prix courant observé ~829 EUR. Quelques offres marketplace ou déstockage vers 749-780 EUR. Marque premium, peu de braderies agressives mais promos de fin d'année possibles.",
+        "trend": "stable",
+        "confidence": 40
       }
     ]
   },
@@ -1064,6 +1112,10 @@
       "2026-12-13": {
         "min": 699,
         "typical": 769
+      },
+      "2026-12-20": {
+        "min": 679,
+        "typical": 759
       }
     },
     "checks": [
@@ -1226,6 +1278,14 @@
         "notes": "Gamme iQ300 bien distribuée. Prix compétitif vs cible. Tendance légère baisse sur ce segment entrée/milieu de gamme Siemens. CDiscount parfois agressif.",
         "trend": "baisse",
         "confidence": 38
+      },
+      {
+        "date": "2026-12-20",
+        "typical": 759,
+        "low": 679,
+        "notes": "Combiné Siemens iQ300 bien distribué, concurrent direct du Bosch Serie 6 (groupe BSH). Prix courant ~759 EUR, offres promotionnelles fréquentes vers 679-709 EUR. Concurrence BSH interne tire les prix vers le bas.",
+        "trend": "baisse",
+        "confidence": 43
       }
     ]
   },
@@ -1308,6 +1368,10 @@
         "typical": 849
       },
       "2026-12-13": {
+        "min": 769,
+        "typical": 849
+      },
+      "2026-12-20": {
         "min": 769,
         "typical": 849
       }
@@ -1472,6 +1536,14 @@
         "notes": "Modèle AEG inox, distribution plus sélective. Prix catalogue souvent respecté, promotions moins fréquentes. Marketplace peut offrir -10% à -15%.",
         "trend": "stable",
         "confidence": 30
+      },
+      {
+        "date": "2026-12-20",
+        "typical": 849,
+        "low": 769,
+        "notes": "Combiné AEG CustomFlex, positionnement premium Electrolux Group. Prix courant ~849 EUR, baisses observées lors de promos enseignes vers 769-799 EUR. Modèle moins distribué que Bosch/LG, moins de pression concurrentielle sur le prix.",
+        "trend": "stable",
+        "confidence": 38
       }
     ]
   }
